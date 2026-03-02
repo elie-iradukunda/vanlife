@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans m-0 p-0 text-[#161616] bg-[#FFF7ED];
+  }
+}
+
+/* Custom transitions or any special animations can still live here */
+.transition-transform {
+  transition: transform 0.1s ease-in-out;
+}
